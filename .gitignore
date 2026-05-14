@@ -1,0 +1,5 @@
+data/*.json
+data/*.tmp
+*.exe
+frontend/.next/
+frontend/node_modules/
